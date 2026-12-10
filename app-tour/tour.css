@@ -8,3 +8,10 @@
 @media print{.slide[hidden]{display:grid!important}.site-header,.tour-controls,.mockup-caption,footer{display:none}.slide{break-after:page;height:950px}.phone{transform:none}.floating-note{display:none}}
 
 @media(max-width:760px){main{display:flex;flex-direction:column}.tour-heading{order:0}.tour-controls{order:1;top:0;bottom:auto;margin-top:0;margin-bottom:21px;border-top:0;border-bottom:1px solid var(--line);padding-top:10px}#slides{order:2}.mockup-caption{order:3}noscript{order:4}}
+
+/* Mobile photo crops keep the original square collage in proportion. */
+@media(max-width:760px){
+ .look-image,.card-photo{background-size:200% auto}
+ .preview-photo{height:auto;aspect-ratio:1;background-size:200% auto}
+ .cafe-image{background-size:auto 200%}
+}

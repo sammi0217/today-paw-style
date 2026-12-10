@@ -222,3 +222,10 @@
 }
 
 @media(max-width:760px){#app-showcase .story h3 br:last-of-type{display:initial}}
+
+/* Mobile photo crops keep the original square collage in proportion. */
+@media(max-width:760px){
+ #app-showcase .look-image,#app-showcase .card-photo{background-size:200% auto}
+ #app-showcase .preview-photo{height:auto;aspect-ratio:1;background-size:200% auto}
+ #app-showcase .cafe-image{background-size:auto 200%}
+}
