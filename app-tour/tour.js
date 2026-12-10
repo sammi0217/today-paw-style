@@ -11,7 +11,7 @@
   const finish = root.querySelector('#finish');
   const controls = root.querySelector('.tour-controls');
   const pageDots = root.querySelector('.page-dots');
-  if (!slides.length || !previous || !next || !finish || !pageDots) return;
+  if (!slides.length || !finish || !pageDots) return;
   let current = 0;
 
   function positionPage() {
@@ -42,8 +42,8 @@
     });
     root.querySelector('#page-number').textContent = String(current + 1).padStart(2, '0');
     root.querySelector('#page-name').textContent = labels[current];
-    previous.disabled = current === 0;
-    next.hidden = current === slides.length - 1;
+    if (previous) previous.disabled = current === 0;
+    if (next) next.hidden = current === slides.length - 1;
     finish.hidden = current !== slides.length - 1;
     if (updateHash) {
       history.replaceState(null, '', '#' + slides[current].id);
@@ -52,11 +52,11 @@
   }
 
   selectors.forEach(button => button.addEventListener('click', () => showPage(Number(button.dataset.slide))));
-  previous.addEventListener('click', () => {
+  previous?.addEventListener('click', () => {
     showPage(current - 1);
-    if (previous.disabled) next.focus({preventScroll: true});
+    if (previous.disabled) (next || selectors[current]).focus({preventScroll: true});
   });
-  next.addEventListener('click', () => {
+  next?.addEventListener('click', () => {
     showPage(current + 1);
     if (next.hidden) finish.focus({preventScroll: true});
   });

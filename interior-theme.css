@@ -53,7 +53,7 @@
 .scrapbook-article .review-strip{background:#d9dfc9;border-radius:0;border-top:1px dotted #989e85;border-bottom:1px dotted #989e85;color:#424939}
 .scrapbook-article .review-label{border:1px solid #8b957b;color:#4e5d43;border-radius:0}
 .scrapbook-article .reading-layout{padding-top:65px}
-.scrapbook-article .toc{background:#c4d4e2;padding:23px 18px;transform:rotate(-1deg);box-shadow:2px 3px 6px #4c514b14}
+.scrapbook-article .toc{background:#c4d4e2;padding:23px 18px;transform:none;box-shadow:2px 3px 6px #4c514b14}
 .scrapbook-article .toc nav{border-left:1px dotted #8797a1;padding-left:12px}
 .scrapbook-article .toc nav a{color:#47545b}
 .scrapbook-article .toc nav a.active{color:#793f55}
