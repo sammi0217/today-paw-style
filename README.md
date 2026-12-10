@@ -4,7 +4,8 @@
 
 ## 頁面
 
-- `index.html`：原型首頁、穿搭筆記入口與兩篇文章卡片。
+- `index.html`：品牌首頁，包含價值主張、四步流程、穿搭筆記與試用入口。
+- `prototype/index.html`：獨立互動原型。
 - `journal/index.html`：穿搭筆記列表。
 - `journal/matching-outfits-with-dogs/index.html`：森林咖啡日穿搭文章。
 - `journal/city-gentleman/index.html`：城市散步日穿搭文章。
@@ -22,3 +23,9 @@
 ## 發布
 
 GitHub Pages 從 `main` 分支的根目錄發布，無需安裝依賴或建置。
+
+## App 介紹
+
+`app-tour/index.html`：五頁手機 Mockup，支援分頁按鈕、上／下一頁、鍵盤方向鍵及直接連結。首頁主按鈕可進入介紹；最後連到 `prototype/index.html`。
+
+服務目前為示範原型：對話、真人回覆、AI 預覽與訂位皆非正式連線服務。
